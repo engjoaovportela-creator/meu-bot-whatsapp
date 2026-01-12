@@ -1,0 +1,7 @@
+{
+  "name": "meu-bot-whatsapp",
+  "version": "1.0.0",
+  "dependencies": {
+    "@wppconnect-team/wppconnect": "^1.26.0"
+  }
+}
